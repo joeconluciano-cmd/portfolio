@@ -39,7 +39,13 @@ A personal portfolio website with a **constellation** theme: a starry night sky 
 
 ## Screenshots
 
-_Add screenshots of the dark and light versions here._
+**Dark mode**
+
+![Portfolio in dark mode](screenshots/dark-mode.png)
+
+**Light mode**
+
+![Portfolio in light mode](screenshots/light-mode.png)
 
 ## Author
 
